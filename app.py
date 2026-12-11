@@ -41,7 +41,7 @@ st.caption(
 )
 
 # --- SIDEBAR FILTER ---
-st.sidebar.header("⚙️ Filter Eksplorasi")
+st.sidebar.header(" Filter Eksplorasi")
 selected_variant = st.sidebar.selectbox(
     "Pilih Varian p53:", ["WT", "R175H", "Y220C", "R273H"]
 )
@@ -68,13 +68,13 @@ st.sidebar.dataframe(
 tab1, tab2, tab3, tab4, tab5 = st.tabs([
     "1. Beranda & Mutan",
     "2. Sekuens FASTA",
-    "3. Prediksi & Threshold (Anggota 4)",
-    "4. Validasi Eksperimen (Anggota 3)",
-    "5. Komparasi & Biologis (Anggota 5 & 6)",
+    "3. Prediksi & Threshold ",
+    "4. Validasi Eksperimen ",
+    "5. Komparasi & Biologis ",
 ])
 
 # ==========================================
-# TAB 1: BERANDA & PROFIL MUTAN (ANGGOTA 1)
+# TAB 1: BERANDA & PROFIL MUTAN
 # ==========================================
 with tab1:
   st.subheader("Tentang Protein p53 & Varian Mutan Terpilih")
