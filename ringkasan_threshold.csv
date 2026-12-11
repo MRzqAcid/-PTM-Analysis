@@ -1,0 +1,13 @@
+variant,threshold,sites,pairs,kinases,assessed
+WT,Low,20,31,4,249
+WT,Medium,16,22,4,249
+WT,High,9,11,4,249
+R175H,Low,20,31,4,249
+R175H,Medium,15,21,4,249
+R175H,High,9,11,4,249
+Y220C,Low,20,31,4,248
+Y220C,Medium,16,22,4,248
+Y220C,High,8,10,3,248
+R273H,Low,20,31,4,249
+R273H,Medium,16,22,4,249
+R273H,High,9,11,4,249

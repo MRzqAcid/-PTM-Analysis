@@ -1,0 +1,14 @@
+position,residue,annotation,evidence,pubmed
+9,S,Phosphoserine; by HIPK4,ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/18022393/
+15,S,"Phosphoserine; by CDK5, PRPK, AMPK, NUAK1 and ATM",ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/10570149/ | https://pubmed.ncbi.nlm.nih.gov/11554766/ | https://pubmed.ncbi.nlm.nih.gov/15866171/ | https://pubmed.ncbi.nlm.nih.gov/17108107/ | https://pubmed.ncbi.nlm.nih.gov/17591690/ | https://pubmed.ncbi.nlm.nih.gov/17967874/ | https://pubmed.ncbi.nlm.nih.gov/21317932/ | https://pubmed.ncbi.nlm.nih.gov/28842590/
+18,T,"Phosphothreonine; by CK1, VRK1 and VRK2",ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/10606744/ | https://pubmed.ncbi.nlm.nih.gov/10951572/ | https://pubmed.ncbi.nlm.nih.gov/16704422/ | https://pubmed.ncbi.nlm.nih.gov/31527692/
+20,S,"Phosphoserine; by CHEK2, CK1 and PLK3",ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/10570149/ | https://pubmed.ncbi.nlm.nih.gov/11447225/ | https://pubmed.ncbi.nlm.nih.gov/11551930/ | https://pubmed.ncbi.nlm.nih.gov/12810724/ | https://pubmed.ncbi.nlm.nih.gov/20041275/
+33,S,Phosphoserine; by CDK5 and CDK7,ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/17591690/ | https://pubmed.ncbi.nlm.nih.gov/9372954/
+37,S,Phosphoserine; by MAPKAPK5,ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/17254968/
+46,S,"Phosphoserine; by CDK5, DYRK2, HIPK2 and PKC/PRKCG",ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/11740489/ | https://pubmed.ncbi.nlm.nih.gov/11780126/ | https://pubmed.ncbi.nlm.nih.gov/16377624/ | https://pubmed.ncbi.nlm.nih.gov/17349958/ | https://pubmed.ncbi.nlm.nih.gov/17591690/
+55,T,Phosphothreonine; by TAF1 and GRK5,ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/15053879/ | https://pubmed.ncbi.nlm.nih.gov/20124405/
+183,S,Phosphoserine; by AURKB,ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/20959462/
+269,S,Phosphoserine; by AURKB,ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/20959462/
+284,T,Phosphothreonine; by AURKB,ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/20959462/
+315,S,"Phosphoserine; by AURKA, CDK1 and CDK2",ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/10884347/ | https://pubmed.ncbi.nlm.nih.gov/14702041/
+392,S,"Phosphoserine; by CK2, CDK2 and NUAK1",ECO:0000269,https://pubmed.ncbi.nlm.nih.gov/10884347/ | https://pubmed.ncbi.nlm.nih.gov/11239457/ | https://pubmed.ncbi.nlm.nih.gov/17108107/ | https://pubmed.ncbi.nlm.nih.gov/21317932/ | https://pubmed.ncbi.nlm.nih.gov/22214662/ | https://pubmed.ncbi.nlm.nih.gov/35618207/
