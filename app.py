@@ -249,7 +249,7 @@ with tab3:
   csv_bytes = filtered_df[display_cols].to_csv(index=False).encode("utf-8")
   st.download_button(
       label=(
-          f"⬇️ Unduh Tabel {selected_variant} ({selected_threshold}) dalam"
+          f" Unduh Tabel {selected_variant} ({selected_threshold}) dalam"
           " Format CSV"
       ),
       data=csv_bytes,
@@ -351,7 +351,7 @@ with tab4:
 
     eksp_bytes = df_eksp.to_csv(index=False).encode("utf-8")
     st.download_button(
-        label="⬇️ Unduh Data 13 Situs Acuan UniProt (CSV)",
+        label=" Unduh Data 13 Situs Acuan UniProt (CSV)",
         data=eksp_bytes,
         file_name="situs_eksperimental_uniprot.csv",
         mime="text/csv",
@@ -372,7 +372,7 @@ with tab5:
 
   if os.path.exists("hasil_ringkasan_varian.csv"):
     with st.expander(
-        "📊 Lihat Rekapitulasi Keseluruhan Antar-Varian"
+        " Lihat Rekapitulasi Keseluruhan Antar-Varian"
         " (`hasil_ringkasan_varian.csv`)",
         expanded=True,
     ):
@@ -447,14 +447,14 @@ with tab5:
 
     komp_bytes = df_komp_view.to_csv(index=False).encode("utf-8")
     st.download_button(
-        label="⬇️ Unduh Tabel Komparasi Mutan vs WT (CSV)",
+        label=" Unduh Tabel Komparasi Mutan vs WT (CSV)",
         data=komp_bytes,
         file_name=f"komparasi_{selected_variant}_{selected_threshold}.csv",
         mime="text/csv",
     )
   else:
     st.info(
-        "⏳ **Menunggu Kiriman Anggota 5:** Letakkan `hasil_perbandingan_detail.csv`"
+        "**Menunggu Kiriman Anggota 5:** Letakkan `hasil_perbandingan_detail.csv`"
         " di folder `(PTM) Analysis`."
     )
 
@@ -480,15 +480,15 @@ with tab5:
     )
 
     sub_tab1, sub_tab2 = st.tabs([
-        "🧬 Anotasi Biologis 13 Situs Acuan",
-        "🔗 Evaluasi 16 Pasangan Situs–Kinase Literatur",
+        " Anotasi Biologis 13 Situs Acuan",
+        " Evaluasi 16 Pasangan Situs–Kinase Literatur",
     ])
 
     with sub_tab1:
       st.dataframe(df_anot_situs, hide_index=True, use_container_width=True)
       anot_situs_csv = df_anot_situs.to_csv(index=False).encode("utf-8")
       st.download_button(
-          label="⬇️ Unduh Anotasi 13 Situs (CSV)",
+          label=" Unduh Anotasi 13 Situs (CSV)",
           data=anot_situs_csv,
           file_name="anotasi_13_situs_p53.csv",
           mime="text/csv",
@@ -498,7 +498,7 @@ with tab5:
       st.dataframe(df_anot_pasangan, hide_index=True, use_container_width=True)
       anot_pas_csv = df_anot_pasangan.to_csv(index=False).encode("utf-8")
       st.download_button(
-          label="⬇️ Unduh Evaluasi 16 Pasangan Kinase (CSV)",
+          label=" Unduh Evaluasi 16 Pasangan Kinase (CSV)",
           data=anot_pas_csv,
           file_name="evaluasi_16_pasangan_kinase.csv",
           mime="text/csv",
