@@ -3,15 +3,13 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-# Konfigurasi halaman utama
+
 st.set_page_config(
     page_title="Analisis Fosforilasi p53 - GPS 6.0",
     page_icon="🧬",
     layout="wide",
 )
 
-
-# --- FUNGSI PEMUAT DATA ---
 @st.cache_data
 def load_data():
   df_lengkap = pd.read_csv("tabel_lengkap.csv")
@@ -33,14 +31,13 @@ def read_fasta(filepath):
 
 df_lengkap, df_lolos, df_ringkasan, df_cutoff = load_data()
 
-# --- HEADER APLIKASI ---
+
 st.title(" Analisis Fosforilasi Protein p53 (GPS 6.0)")
 st.caption(
     "Dashboard Integrasi Kelompok | Acuan Sekuens: UniProt P04637-1 (393 Residu)"
     " | Panel: ATM, ATR, CHK1, CHK2, ABL1"
 )
 
-# --- SIDEBAR FILTER ---
 st.sidebar.header(" Filter Eksplorasi")
 selected_variant = st.sidebar.selectbox(
     "Pilih Varian p53:", ["WT", "R175H", "Y220C", "R273H"]
@@ -64,7 +61,6 @@ st.sidebar.dataframe(
     use_container_width=True,
 )
 
-# --- NAVIGASI 5 MENU (TAB) ---
 tab1, tab2, tab3, tab4, tab5 = st.tabs([
     "1. Beranda & Mutan",
     "2. Sekuens FASTA",
@@ -73,9 +69,6 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs([
     "5. Komparasi & Biologis ",
 ])
 
-# ==========================================
-# TAB 1: BERANDA & PROFIL MUTAN
-# ==========================================
 with tab1:
   st.subheader("Tentang Protein p53 & Varian Mutan Terpilih")
   st.write(
@@ -118,9 +111,7 @@ with tab1:
   })
   st.table(mutan_info)
 
-# ==========================================
-# TAB 2: SEKUENS FASTA INTERAKTIF
-# ==========================================
+
 with tab2:
   st.subheader(f"Visualisasi Sekuens Asam Amino: p53_{selected_variant}")
   fasta_path = os.path.join("FASTA", f"p53_{selected_variant}.fasta")
@@ -194,9 +185,7 @@ with tab2:
         " di direktori yang sama dengan `app.py`."
     )
 
-# ==========================================
-# TAB 3: PREDIKSI & ANALISIS THRESHOLD (ANGGOTA 4)
-# ==========================================
+
 with tab3:
   st.subheader(
       f"Hasil Prediksi GPS 6.0 — Varian {selected_variant} (Threshold:"
@@ -308,9 +297,7 @@ with tab3:
     )
     st.plotly_chart(fig_sites, use_container_width=True)
 
-# ==========================================
-# TAB 4: VALIDASI EKSPERIMEN (ANGGOTA 3)
-# ==========================================
+
 with tab4:
   st.subheader(
       "Validasi Prediksi Wild-Type (WT) terhadap 13 Situs Acuan UniProt"
@@ -376,9 +363,7 @@ with tab4:
         " diekstrak ke dalam folder `(PTM) Analysis`."
     )
 
-# ==========================================
-# TAB 5: KOMPARASI & BIOLOGIS (ANGGOTA 5 & 6)
-# ==========================================
+
 with tab5:
   st.subheader("Perbandingan Antar-Varian & Anotasi Biologis")
 
@@ -475,7 +460,7 @@ with tab5:
 
   st.divider()
 
-  # Bagian 2: Anotasi Fungsi Biologis & Literatur (Anggota 6)
+  
   st.markdown("**2. Anotasi Fungsi Biologis & Validasi Literatur (Anggota 6)**")
   excel_anot_path = "13 situs dan pasangan kinase.xlsx"
 
