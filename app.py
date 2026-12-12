@@ -367,8 +367,8 @@ with tab4:
 with tab5:
   st.subheader("Perbandingan Antar-Varian & Anotasi Biologis")
 
-  # Bagian 1: Komparasi Mutan vs WT (Anggota 5)
-  st.markdown("**1. Perbandingan Skor Mutan vs Wild-Type (Anggota 5)**")
+  
+  st.markdown("**1. Perbandingan Skor Mutan vs Wild-Type**")
 
   if os.path.exists("hasil_ringkasan_varian.csv"):
     with st.expander(
@@ -460,8 +460,7 @@ with tab5:
 
   st.divider()
 
-  
-  st.markdown("**2. Anotasi Fungsi Biologis & Validasi Literatur (Anggota 6)**")
+  st.markdown("**2. Anotasi Fungsi Biologis & Validasi Literatur**")
   excel_anot_path = "13 situs dan pasangan kinase.xlsx"
 
   if os.path.exists(excel_anot_path):
